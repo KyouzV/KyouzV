@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="./asset/banner.gif" width="100%">
+<div align="center">
+  <img src="./assets/banner.gif" width="75%" alt="Animated banner" />
+</div>
 
 <h1>KyouzV</h1>
 
