@@ -4,7 +4,7 @@
 
 <h1>KyouzV</h1>
 
-<h3>Game Developer | 3D Environment Artist</h3>
+<h3>Game Developer | 3D Artist</h3>
 
 <p>
 Creating surreal worlds, atmospheric environments,
@@ -20,4 +20,4 @@ and experimental games.
 - Informatics student
 - Learning Godot and Blender
 - Interested in game development
-- Exploring surreal environment design
+- Interested in 2D and 3D Arts
