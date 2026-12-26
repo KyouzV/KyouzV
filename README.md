@@ -1,16 +1,23 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**KyouzV/KyouzV** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="./assets/banner.png" width="100%">
 
-Here are some ideas to get you started:
+<h1>KyouzV</h1>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<h3>Game Developer | 3D Environment Artist</h3>
+
+<p>
+Creating surreal worlds, atmospheric environments,
+and experimental games.
+</p>
+
+</div>
+
+---
+
+## About Me
+
+- Informatics student
+- Learning Godot and Blender
+- Interested in game development
+- Exploring surreal environment design
