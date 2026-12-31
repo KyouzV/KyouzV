@@ -1,9 +1,6 @@
 <div align="center">
 
   <img src="./asset/banner.gif" width="45%" alt="Animated banner" />
-
-  <h1>KyouzV</h1>
-
   <p>
     Hi there! I'm KyouzV, a college student and aspiring solo game developer.
     I'm currently learning Godot and exploring 3D art.
